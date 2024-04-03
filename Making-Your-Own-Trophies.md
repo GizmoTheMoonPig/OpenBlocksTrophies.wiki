@@ -34,14 +34,18 @@ Each field should be self-explanatory, but if not here's an explanation for each
 - `offset (double)`: the size of the vertical offset the trophy has from the base. As expected, a negative offset will
   make the entity move down, and a positive offset will make it go up.
 - `behavior`: defines what the entity does when right-clicked. You can read more about the different behaviors in the mod here: [[Behavior List]]
-- `variants`: a list of different "variants" a mob has. There are 2 ways to define variants. More information on that
-  below. *(2.0+ only)*
+- `variants`: a list of different "variants" a mob has. There are 2 ways to define variants. More information on how variants are formatted can be found here: [[Creating Trophy Variants]] *(2.0+ only)*
 
 _**Note that all fields except the entity string are optional. This means all you need to set up a trophy is just 3 lines!**_
 
 ---
 
-Jsons should be put in `data/modid/trophies`. All trophies will automatically be registered, added to the creative tab,
-and drop from their respective mobs.
+Jsons should be put in `data/modid/trophies`. All trophies will automatically be registered, added to the creative tab, and drop from their respective mobs.
 
 ---
+
+### Conditional Trophies
+
+Starting in version 4.0, in 1.20.4 and above, trophies can now use Neoforge's Conditions system. You can read more about it [here](https://docs.neoforged.net/docs/resources/server/conditional/) if you're interested.
+
+Trophy conditions work exactly the same as documented in Neoforge's documentation, meaning you can also utilize moddedconditions!
