@@ -98,4 +98,4 @@ Example:
 
 Adding this to a trophy json will put an iron helmet on their head and a cookie in their main hand.
 You can read more about entity and item data
-tags [here](https://antifandom.com/minecraft/wiki/Tutorials/Command_NBT_tags) if you're interested.
+tags [here](https://minecraft.wiki/w/Tutorials/Command_NBT_tags) if you're interested.
