@@ -34,7 +34,7 @@ Every trophy is registered through a json. Here is the base mod's Creeper trophy
 
 Each field should be self-explanatory, but if not here's an explanation for each:
 
-- `replace (boolean)`: whether this trophy config should replace another one *(4.1+ only)*
+- `replace (boolean)`: whether this trophy config should replace another one *(4.2+ only)*
 - `entity (string)`: the entity you're making a trophy for.
 - `drop_chance (double)`: the chance the entity defined will drop its trophy. This number should be anywhere from 0.0 to
   1.0. Works as a percent. (example: 0.001, the default, is a 0.1% chance. 0.4 would be a 40% chance.)
@@ -55,6 +55,6 @@ Jsons should be put in `data/modid/trophies`. All trophies will automatically be
 
 ### Conditional Trophies
 
-Starting in version 4.0, in 1.20.4 and above, trophies can now use Neoforge's Conditions system. You can read more about it [here](https://docs.neoforged.net/docs/resources/server/conditional/) if you're interested.
+Starting in version 4.2, trophies can now use Neoforge's Conditions system. You can read more about it [here](https://docs.neoforged.net/docs/resources/server/conditional/) if you're interested.
 
 Trophy conditions work exactly the same as documented in Neoforge's documentation, meaning you can also utilize moddedconditions!
