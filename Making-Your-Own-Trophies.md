@@ -57,4 +57,4 @@ Jsons should be put in `data/modid/trophies`. All trophies will automatically be
 
 Starting in version 4.2, trophies can now use Neoforge's Conditions system. You can read more about it [here](https://docs.neoforged.net/docs/resources/server/conditional/) if you're interested.
 
-Trophy conditions work exactly the same as documented in Neoforge's documentation, meaning you can also utilize moddedconditions!
+Trophy conditions work exactly the same as documented in Neoforge's documentation, meaning you can also utilize modded conditions!
