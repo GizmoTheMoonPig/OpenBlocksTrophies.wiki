@@ -6,7 +6,16 @@ Every trophy is registered through a json. Here is the base mod's Creeper trophy
   "entity": "minecraft:creeper",
   "drop_chance": 0.001,
   "scale": 1.0,
-  "offset": 0.0,
+  "offset": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rotation": [
+    0.0,
+    0.0,
+    0.0
+  ],
   "behavior": {
     "type": "obtrophies:explosion",
     "destructive": false,
@@ -31,8 +40,8 @@ Each field should be self-explanatory, but if not here's an explanation for each
   1.0. Works as a percent. (example: 0.001, the default, is a 0.1% chance. 0.4 would be a 40% chance.)
 - `scale (double)`: the scale of the entity on the trophy. I recommended keeping it at 2.0 or below depending on the
   mob's size if you want it to fit, but you can do what you want.
-- `offset (double)`: the size of the vertical offset the trophy has from the base. As expected, a negative offset will
-  make the entity move down, and a positive offset will make it go up.
+- `offset (double array)`: a 3 number array that defines the x, y, and z offset of a mob on a trophy. *(4.2+ only)*
+- `rotation (double array)`: a 3 number array that defines the x, y, and z rotation of a mob on a trophy. *(4.2+ only)*
 - `behavior`: defines what the entity does when right-clicked. You can read more about the different behaviors in the mod here: [[Behavior List]]
 - `variants`: a list of different "variants" a mob has. There are 2 ways to define variants. More information on how variants are formatted can be found here: [[Creating Trophy Variants]] *(2.0+ only)*
 
